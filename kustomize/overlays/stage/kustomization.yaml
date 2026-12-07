@@ -6,7 +6,7 @@ resources:
 
 # adding prefix
 namePrefix: stage-
-nameSuffix: -v1.0
+nameSuffix: "-v1.0"
 
 
 # Patches
