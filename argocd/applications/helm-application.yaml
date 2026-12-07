@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/rslim087a/kubernetes-argoCD-tutorial.git
+    repoURL: https://github.com/ms2808799-ops/kubernetes-argoCD-tutorial.git
     targetRevision: HEAD
     path: helm/grade-submission
     helm:
