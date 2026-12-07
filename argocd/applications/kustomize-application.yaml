@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/ms2808799-ops/kubernetes-argoCD-tutorial.git
     targetRevision: HEAD
-    path: kustomize/overlays/dev
+    path: kustomize/overlays/stage
   destination:
     server: https://kubernetes.default.svc
     namespace: grade-demo
